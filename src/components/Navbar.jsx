@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -65,7 +64,7 @@ export default function Navbar() {
       {/* Main Navbar */}
       <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/95 backdrop-blur-xl">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex h-[19] items-center justify-between gap-5">
+          <div className="flex h-18 items-center justify-between gap-5">
 
             {/* Logo */}
             <Link
@@ -105,7 +104,7 @@ export default function Navbar() {
             {/* Desktop Search */}
             <form
               onSubmit={handleSearch}
-              className="hidden max-w-[65.2]] flex-1 items-center rounded-xl border border-gray-200 bg-gray-50 px-3 transition focus-within:border-brand-600 focus-within:bg-white focus-within:ring-4 focus-within:ring-brand-600/10 md:flex"
+              className="hidden max-w-65 flex-1 items-center rounded-xl border border-gray-200 bg-gray-50 px-3 transition focus-within:border-brand-600 focus-within:bg-white focus-within:ring-4 focus-within:ring-brand-600/10 md:flex"
             >
               <Search size={17} className="shrink-0 text-gray-400" />
               <input
@@ -135,7 +134,7 @@ export default function Navbar() {
               >
                 <ArrowLeftRight size={21} strokeWidth={1.9} />
                 {ids.length > 0 && (
-                  <span className="absolute -right-1 -top-1 flex h-[4.5] min-w-[4.5] items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white">
+                  <span className="absolute -right-1 -top-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white">
                     {ids.length}
                   </span>
                 )}
@@ -154,7 +153,7 @@ export default function Navbar() {
                     initial={{ scale: 0.5 }}
                     animate={{ scale: 1 }}
                     transition={{ type: 'spring', stiffness: 400, damping: 12 }}
-                    className="absolute -right-1 -top-1 flex h-[4.5] min-w-[4.5] items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white"
+                    className="absolute -right-1 -top-1 flex h-4.5 min-w-4.5 items-center justify-center rounded-full bg-brand-600 px-1 text-[10px] font-bold text-white"
                   >
                     {totalItems}
                   </motion.span>
@@ -171,7 +170,7 @@ export default function Navbar() {
                     <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-600 text-sm font-bold text-white">
                       {user.name[0].toUpperCase()}
                     </span>
-                    <span className="max-w-[22.5] truncate text-sm font-semibold text-ink-900">
+                    <span className="max-w-22.5 truncate text-sm font-semibold text-ink-900">
                       {user.name.split(' ')[0]}
                     </span>
                     <ChevronDown size={15} className="text-gray-400" />
