@@ -1,0 +1,262 @@
+[
+  {
+    "id": 1,
+    "brand": "Samsung",
+    "name": "Galaxy S24",
+    "price": 259999,
+    "image": "/images/phones/1.jpg",
+    "colors": [
+      "Black",
+      "Violet",
+      "Gray"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.2\" AMOLED 120Hz",
+      "camera": "50MP + 12MP + 10MP",
+      "battery": 4000,
+      "processor": "Exynos 2400"
+    },
+    "rating": 4.6,
+    "stock": 12
+  },
+  {
+    "id": 2,
+    "brand": "Apple",
+    "name": "iPhone 15",
+    "price": 289999,
+    "image": "/images/phones/2.jpg",
+    "colors": [
+      "Black",
+      "Blue",
+      "Pink"
+    ],
+    "specs": {
+      "ram": 6,
+      "storage": 128,
+      "display": "6.1\" Super Retina OLED",
+      "camera": "48MP + 12MP",
+      "battery": 3349,
+      "processor": "A16 Bionic"
+    },
+    "rating": 4.7,
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "brand": "Xiaomi",
+    "name": "Redmi Note 13 Pro",
+    "price": 74999,
+    "image": "/images/phones/3.jpg",
+    "colors": [
+      "Black",
+      "Blue",
+      "Purple"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.67\" AMOLED 120Hz",
+      "camera": "200MP + 8MP + 2MP",
+      "battery": 5100,
+      "processor": "Snapdragon 7s Gen 2"
+    },
+    "rating": 4.4,
+    "stock": 25
+  },
+  {
+    "id": 4,
+    "brand": "Infinix",
+    "name": "Note 40",
+    "price": 44999,
+    "image": "/images/phones/4.jpg",
+    "colors": [
+      "Black",
+      "Gold"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.78\" AMOLED 120Hz",
+      "camera": "108MP + 2MP",
+      "battery": 5000,
+      "processor": "Helio G99 Ultimate"
+    },
+    "rating": 4.2,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "brand": "Samsung",
+    "name": "Galaxy A55",
+    "price": 109999,
+    "image": "/images/phones/5.jpg",
+    "colors": [
+      "Navy",
+      "Lilac",
+      "Black"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.6\" AMOLED 120Hz",
+      "camera": "50MP + 12MP + 5MP",
+      "battery": 5000,
+      "processor": "Exynos 1480"
+    },
+    "rating": 4.4,
+    "stock": 18
+  },
+  {
+    "id": 6,
+    "brand": "Apple",
+    "name": "iPhone 15 Pro Max",
+    "price": 349999,
+    "image": "/images/phones/6.jpg",
+    "colors": [
+      "Natural Titanium",
+      "Black Titanium",
+      "Blue Titanium"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.7\" Super Retina XDR",
+      "camera": "48MP + 12MP + 12MP",
+      "battery": 4441,
+      "processor": "A17 Pro"
+    },
+    "rating": 4.8,
+    "stock": 5
+  },
+  {
+    "id": 7,
+    "brand": "Xiaomi",
+    "name": "Poco X6 Pro",
+    "price": 79999,
+    "image": "/images/phones/7.jpg",
+    "colors": [
+      "Black",
+      "Yellow",
+      "Grey"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.67\" AMOLED 120Hz",
+      "camera": "64MP + 8MP + 2MP",
+      "battery": 5000,
+      "processor": "Dimensity 8300 Ultra"
+    },
+    "rating": 4.5,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "brand": "Infinix",
+    "name": "Hot 40 Pro",
+    "price": 32999,
+    "image": "/images/phones/8.jpg",
+    "colors": [
+      "Black",
+      "Green",
+      "Blue"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 128,
+      "display": "6.78\" IPS 120Hz",
+      "camera": "108MP + 2MP",
+      "battery": 5000,
+      "processor": "Helio G99"
+    },
+    "rating": 4.1,
+    "stock": 40
+  },
+  {
+    "id": 9,
+    "brand": "Oppo",
+    "name": "Reno 11",
+    "price": 99999,
+    "image": "/images/phones/9.jpg",
+    "colors": [
+      "Rock Grey",
+      "Wave Green"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 256,
+      "display": "6.7\" AMOLED 120Hz",
+      "camera": "50MP + 32MP + 8MP",
+      "battery": 5000,
+      "processor": "Dimensity 7050"
+    },
+    "rating": 4.3,
+    "stock": 15
+  },
+  {
+    "id": 10,
+    "brand": "Oppo",
+    "name": "A78",
+    "price": 52999,
+    "image": "/images/phones/10.jpg",
+    "colors": [
+      "Black",
+      "Blue"
+    ],
+    "specs": {
+      "ram": 8,
+      "storage": 128,
+      "display": "6.43\" AMOLED 90Hz",
+      "camera": "50MP + 2MP",
+      "battery": 5000,
+      "processor": "Snapdragon 680"
+    },
+    "rating": 4,
+    "stock": 22
+  },
+  {
+    "id": 11,
+    "brand": "Vivo",
+    "name": "V30",
+    "price": 119999,
+    "image": "/images/phones/11.jpg",
+    "colors": [
+      "Green",
+      "Black",
+      "Peacock"
+    ],
+    "specs": {
+      "ram": 12,
+      "storage": 256,
+      "display": "6.78\" AMOLED 120Hz",
+      "camera": "50MP + 50MP",
+      "battery": 5000,
+      "processor": "Snapdragon 7 Gen 3"
+    },
+    "rating": 4.5,
+    "stock": 14
+  },
+  {
+    "id": 12,
+    "brand": "Vivo",
+    "name": "Y28",
+    "price": 36999,
+    "image": "/images/phones/12.jpg",
+    "colors": [
+      "Black",
+      "Green"
+    ],
+    "specs": {
+      "ram": 6,
+      "storage": 128,
+      "display": "6.56\" IPS 90Hz",
+      "camera": "50MP + 2MP",
+      "battery": 5000,
+      "processor": "Helio G85"
+    },
+    "rating": 3.9,
+    "stock": 35
+  }
+]

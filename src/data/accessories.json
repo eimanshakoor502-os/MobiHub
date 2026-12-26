@@ -1,0 +1,211 @@
+[
+  {
+    "id": 1,
+    "type": "accessory",
+    "brand": "Samsung",
+    "name": "25W Fast Charger",
+    "category": "Chargers",
+    "price": 3499,
+    "image": "/images/accessories/1.jpg",
+    "rating": 4.5,
+    "stock": 40
+  },
+  {
+    "id": 2,
+    "type": "accessory",
+    "brand": "Anker",
+    "name": "20W USB-C Charger",
+    "category": "Chargers",
+    "price": 2999,
+    "image": "/images/accessories/2.jpg",
+    "rating": 4.6,
+    "stock": 35
+  },
+  {
+    "id": 3,
+    "type": "accessory",
+    "brand": "Apple",
+    "name": "20W Power Adapter",
+    "category": "Chargers",
+    "price": 5999,
+    "image": "/images/accessories/3.jpg",
+    "rating": 4.7,
+    "stock": 25
+  },
+  {
+    "id": 4,
+    "type": "accessory",
+    "brand": "Baseus",
+    "name": "Type-C to Type-C Cable 1m",
+    "category": "Cables",
+    "price": 1299,
+    "image": "/images/accessories/4.jpg",
+    "rating": 4.3,
+    "stock": 60
+  },
+  {
+    "id": 5,
+    "type": "accessory",
+    "brand": "Apple",
+    "name": "Lightning Cable 1m",
+    "category": "Cables",
+    "price": 3499,
+    "image": "/images/accessories/5.jpg",
+    "rating": 4.4,
+    "stock": 30
+  },
+  {
+    "id": 6,
+    "type": "accessory",
+    "brand": "Ugreen",
+    "name": "3-in-1 Charging Cable",
+    "category": "Cables",
+    "price": 1799,
+    "image": "/images/accessories/6.jpg",
+    "rating": 4.2,
+    "stock": 45
+  },
+  {
+    "id": 7,
+    "type": "accessory",
+    "brand": "Samsung",
+    "name": "Galaxy Buds FE",
+    "category": "Earbuds",
+    "price": 15999,
+    "image": "/images/accessories/7.jpg",
+    "rating": 4.4,
+    "stock": 20
+  },
+  {
+    "id": 8,
+    "type": "accessory",
+    "brand": "Apple",
+    "name": "AirPods 3rd Gen",
+    "category": "Earbuds",
+    "price": 39999,
+    "image": "/images/accessories/8.jpg",
+    "rating": 4.8,
+    "stock": 12
+  },
+  {
+    "id": 9,
+    "type": "accessory",
+    "brand": "Xiaomi",
+    "name": "Redmi Buds 5",
+    "category": "Earbuds",
+    "price": 6999,
+    "image": "/images/accessories/9.jpg",
+    "rating": 4.3,
+    "stock": 38
+  },
+  {
+    "id": 10,
+    "type": "accessory",
+    "brand": "Oraimo",
+    "name": "FreePods 4",
+    "category": "Earbuds",
+    "price": 5499,
+    "image": "/images/accessories/10.jpg",
+    "rating": 4.1,
+    "stock": 50
+  },
+  {
+    "id": 11,
+    "type": "accessory",
+    "brand": "Anker",
+    "name": "10000mAh Power Bank",
+    "category": "Power Banks",
+    "price": 7499,
+    "image": "/images/accessories/11.jpg",
+    "rating": 4.6,
+    "stock": 28
+  },
+  {
+    "id": 12,
+    "type": "accessory",
+    "brand": "Baseus",
+    "name": "20000mAh 22.5W Power Bank",
+    "category": "Power Banks",
+    "price": 9999,
+    "image": "/images/accessories/12.jpg",
+    "rating": 4.5,
+    "stock": 22
+  },
+  {
+    "id": 13,
+    "type": "accessory",
+    "brand": "Apple",
+    "name": "Silicone Case iPhone 15",
+    "category": "Cases",
+    "price": 1999,
+    "image": "/images/accessories/13.jpg",
+    "rating": 4.3,
+    "stock": 55
+  },
+  {
+    "id": 14,
+    "type": "accessory",
+    "brand": "Spigen",
+    "name": "Armor Case Galaxy S24",
+    "category": "Cases",
+    "price": 2499,
+    "image": "/images/accessories/14.jpg",
+    "rating": 4.5,
+    "stock": 33
+  },
+  {
+    "id": 15,
+    "type": "accessory",
+    "brand": "Generic",
+    "name": "Clear Case Redmi Note 13 Pro",
+    "category": "Cases",
+    "price": 999,
+    "image": "/images/accessories/15.jpg",
+    "rating": 4,
+    "stock": 70
+  },
+  {
+    "id": 16,
+    "type": "accessory",
+    "brand": "Generic",
+    "name": "Tempered Glass Protector",
+    "category": "Screen Protectors",
+    "price": 799,
+    "image": "/images/accessories/16.jpg",
+    "rating": 4.2,
+    "stock": 90
+  },
+  {
+    "id": 17,
+    "type": "accessory",
+    "brand": "Spigen",
+    "name": "Privacy Glass iPhone 15",
+    "category": "Screen Protectors",
+    "price": 1499,
+    "image": "/images/accessories/17.jpg",
+    "rating": 4.4,
+    "stock": 40
+  },
+  {
+    "id": 18,
+    "type": "accessory",
+    "brand": "Xiaomi",
+    "name": "Smart Band 8",
+    "category": "Smartwatches",
+    "price": 9999,
+    "image": "/images/accessories/18.jpg",
+    "rating": 4.4,
+    "stock": 26
+  },
+  {
+    "id": 19,
+    "type": "accessory",
+    "brand": "Amazfit",
+    "name": "Bip 5 Smartwatch",
+    "category": "Smartwatches",
+    "price": 14999,
+    "image": "/images/accessories/19.jpg",
+    "rating": 4.3,
+    "stock": 18
+  }
+]
