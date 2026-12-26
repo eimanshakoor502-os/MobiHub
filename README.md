@@ -3,7 +3,7 @@
 A complete frontend e-commerce website for smartphones and accessories, built as Internship Project #02.
 No backend is needed: all data comes from local JSON files and the browser's LocalStorage.
 
-**Live demo:** ADD-YOUR-VERCEL-LINK-HERE
+**Live demo:** https://mobihub-sigma.vercel.app
 
 ## Features
 
